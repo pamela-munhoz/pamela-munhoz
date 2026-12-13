@@ -38,6 +38,7 @@ Backend com **Java / Spring Boot** e testes de API mais avançados.
 
 ### 📌 Projetos em destaque
 - **[playwright-e2e-framework](https://github.com/pamela-munhoz/playwright-e2e-framework)**: framework de testes E2E e de API com Playwright + TypeScript, com Page Objects, fixtures, massa de dados via API e CI com sharding e relatório publicado no GitHub Pages
+- **[cnab-boleto-validator](https://github.com/pamela-munhoz/cnab-boleto-validator)**: validador de arquivos CNAB 240 (FEBRABAN) e boletos bancários, com testes unitários, data-driven e property-based (94 testes, 100% de cobertura de linhas)
 
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/p%C3%A2mela-munhoz-09b983170/) · [pamelafmunhoz@gmail.com](mailto:pamelafmunhoz@gmail.com)
