@@ -1,8 +1,8 @@
 # Oi, eu sou a Pâmela 👋
 
-Analista de Testes em uma empresa de ERP fiscal, atuando em todo o ciclo de qualidade:
-do refinamento do backlog à automação, passando por análise de legislação fiscal
-e suporte N3.
+Analista de Testes em uma empresa de ERP de gestão empresarial (estoque, financeiro e fiscal),
+atuando em todo o ciclo de qualidade: do refinamento do backlog à automação,
+passando por análise de legislação fiscal e suporte N3.
 
 > ⚡ Reduzi o tempo de regressão de **1 semana (manual) para 3 horas (automatizada)**,
 > com uma suíte de **400+ cenários** e validação de XML contra os schemas (XSD) oficiais.
@@ -19,6 +19,11 @@ e suporte N3.
 - Análise de **Notas Técnicas** do governo para implementação no sistema
 - Testes de documentos fiscais eletrônicos: NF-e, NFC-e, NFS-e, CT-e, MDF-e
 - Acompanhamento da **Reforma Tributária** (IBS/CBS)
+
+### 💰 Domínio financeiro
+- Testes de **integração bancária**
+- Importação de extratos **OFX** e arquivos **CNAB** (remessa e retorno)
+- Geração e validação de **boletos**
 
 ### 🔍 Produto e suporte
 - Participação no refinamento e priorização do backlog
