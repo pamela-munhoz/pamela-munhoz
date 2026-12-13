@@ -36,5 +36,8 @@ passando por análise de legislação fiscal e suporte N3.
 ### 📚 Estudando agora
 Backend com **Java / Spring Boot** e testes de API mais avançados.
 
+### 📌 Projetos em destaque
+- **[playwright-e2e-framework](https://github.com/pamela-munhoz/playwright-e2e-framework)**: framework de testes E2E e de API com Playwright + TypeScript, com Page Objects, fixtures, massa de dados via API e CI com sharding e relatório publicado no GitHub Pages
+
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/p%C3%A2mela-munhoz-09b983170/) · [pamelafmunhoz@gmail.com](mailto:pamelafmunhoz@gmail.com)
