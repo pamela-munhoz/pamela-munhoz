@@ -31,10 +31,5 @@ e suporte N3.
 ### 📚 Estudando agora
 Backend com **Java / Spring Boot** e testes de API mais avançados.
 
-### 📌 Projetos em destaque
-- **[qa-organizer](https://github.com/pamela-munhoz/qa-organizer)**: apontamento de horas e organização das entregas de QA
-- **playwright-e2e-framework**: *em construção*
-- **nfe-xml-tests**: *em construção*
-
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/p%C3%A2mela-munhoz-09b983170/) · [pamelafmunhoz@gmail.com](mailto:pamelafmunhoz@gmail.com)
